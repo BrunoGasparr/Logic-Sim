@@ -1,0 +1,196 @@
+{
+  "ProjectName": "Gaspar",
+  "DLSVersion_LastSaved": "2.1.6",
+  "DLSVersion_EarliestCompatible": "2.0.0",
+  "CreationTime": "2025-04-30T21:47:25.706-03:00",
+  "LastSaveTime": "2025-10-10T00:43:54.367-03:00",
+  "Prefs_MainPinNamesDisplayMode": 0,
+  "Prefs_ChipPinNamesDisplayMode": 1,
+  "Prefs_GridDisplayMode": 1,
+  "Prefs_Snapping": 2,
+  "Prefs_StraightWires": 2,
+  "Prefs_SimPaused": false,
+  "Prefs_SimTargetStepsPerSecond": 1000,
+  "Prefs_SimStepsPerClockTick": 250,
+  "AllCustomChipNames":[
+    "NOT",
+    "AND",
+    "OR",
+    "NOR",
+    "Xor",
+    "Xnor",
+    "HALF-EDER",
+    "Soma 4",
+    "Full Ader",
+    "calculadora 6bits",
+    "full ader eron",
+    "Soma 4 bit",
+    "Half Subtractor",
+    "Full Subtractor",
+    "c1",
+    "c2",
+    "Soma negativa 4bit",
+    "c1 8bit",
+    "c2 8",
+    "mulx8",
+    "8 or",
+    "mux and",
+    "8bit adder",
+    "1n byte adder",
+    "Demux",
+    "7and",
+    "demux and",
+    "ALU",
+    "4b and",
+    "4b xor",
+    "4b or",
+    "4 Shift left ",
+    "4 Shift right",
+    "4 BIT OR",
+    "8 4B OR",
+    "3 and",
+    "3 or",
+    "4 and",
+    "4 OR",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Painel 7 segmentos",
+    "7 segment"
+  ],
+  "StarredList":[
+    {
+      "Name":"IN/OUT",
+      "IsCollection":true
+    },
+    {
+      "Name":"MERGE/SPLIT",
+      "IsCollection":true
+    },
+    {
+      "Name":"BUS",
+      "IsCollection":true
+    },
+    {
+      "Name":"Portas",
+      "IsCollection":true
+    },
+    {
+      "Name":"Adders",
+      "IsCollection":true
+    },
+    {
+      "Name":"subtractors",
+      "IsCollection":true
+    },
+    {
+      "Name":"Mux",
+      "IsCollection":true
+    },
+    {
+      "Name":"Demux",
+      "IsCollection":true
+    },
+    {
+      "Name":"Sistemas",
+      "IsCollection":true
+    },
+    {
+      "Name":"And",
+      "IsCollection":true
+    },
+    {
+      "Name":"OR",
+      "IsCollection":true
+    },
+    {
+      "Name":"Painel 7 segmentos",
+      "IsCollection":false
+    },
+    {
+      "Name":"7 segment",
+      "IsCollection":false
+    }
+  ],
+  "ChipCollections":[
+    {
+      "Chips":["CLOCK","PULSE","KEY","3-STATE BUFFER"],
+      "IsToggledOpen":false,
+      "Name":"BASIC"
+    },
+    {
+      "Chips":["IN-1","IN-4","IN-8","OUT-1","OUT-4","OUT-8"],
+      "IsToggledOpen":false,
+      "Name":"IN/OUT"
+    },
+    {
+      "Chips":["1-4BIT","1-8BIT","4-8BIT","4-1BIT","8-4BIT","8-1BIT"],
+      "IsToggledOpen":false,
+      "Name":"MERGE/SPLIT"
+    },
+    {
+      "Chips":["BUS-1","BUS-4","BUS-8"],
+      "IsToggledOpen":false,
+      "Name":"BUS"
+    },
+    {
+      "Chips":["7-SEGMENT","DOT DISPLAY","RGB DISPLAY","LED"],
+      "IsToggledOpen":false,
+      "Name":"DISPLAY"
+    },
+    {
+      "Chips":["ROM 256×16"],
+      "IsToggledOpen":false,
+      "Name":"MEMORY"
+    },
+    {
+      "Chips":["BUZZER","4b xor","4 Shift left ","4 Shift right","A","B","C","D","E","F","G"],
+      "IsToggledOpen":true,
+      "Name":"OTHER"
+    },
+    {
+      "Chips":["NOT","AND","NAND","OR","NOR","Xor","Xnor"],
+      "IsToggledOpen":false,
+      "Name":"Portas"
+    },
+    {
+      "Chips":["HALF-EDER","Full Ader","full ader eron","Soma 4 bit","Soma 4","calculadora 6bits","8bit adder"],
+      "IsToggledOpen":false,
+      "Name":"Adders"
+    },
+    {
+      "Chips":["c1","c2","Half Subtractor","Full Subtractor","Soma negativa 4bit","c1 8bit","c2 8","1n byte adder"],
+      "IsToggledOpen":false,
+      "Name":"subtractors"
+    },
+    {
+      "Chips":["mulx8"],
+      "IsToggledOpen":false,
+      "Name":"Mux"
+    },
+    {
+      "Chips":["Demux"],
+      "IsToggledOpen":true,
+      "Name":"Demux"
+    },
+    {
+      "Chips":["Painel 7 segmentos","ALU"],
+      "IsToggledOpen":true,
+      "Name":"Sistemas"
+    },
+    {
+      "Chips":["7and","3 and","4 and","mux and","4b and","demux and"],
+      "IsToggledOpen":false,
+      "Name":"And"
+    },
+    {
+      "Chips":["3 or","4 OR","8 or","8 4B OR","4 BIT OR","4b or"],
+      "IsToggledOpen":true,
+      "Name":"OR"
+    }
+  ]
+}
